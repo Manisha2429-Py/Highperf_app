@@ -1,0 +1,449 @@
+[
+    {
+        "label": "pytest",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pytest",
+        "description": "pytest",
+        "detail": "pytest",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncClient",
+        "importPath": "httpx",
+        "description": "httpx",
+        "isExtraImport": true,
+        "detail": "httpx",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "importPath": "app",
+        "description": "app",
+        "isExtraImport": true,
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "Generator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "RedirectResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "SQLModel",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "Session",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "create_engine",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "select",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "SQLModel",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "SQLModel",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "select",
+        "importPath": "sqlmodel",
+        "description": "sqlmodel",
+        "isExtraImport": true,
+        "detail": "sqlmodel",
+        "documentation": {}
+    },
+    {
+        "label": "Item",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "ItemCreate",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Item",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "compute_similarity",
+        "importPath": "compute",
+        "description": "compute",
+        "isExtraImport": true,
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "shutdown_executor",
+        "importPath": "compute",
+        "description": "compute",
+        "isExtraImport": true,
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "ThreadPoolExecutor",
+        "importPath": "concurrent.futures",
+        "description": "concurrent.futures",
+        "isExtraImport": true,
+        "detail": "concurrent.futures",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "create_async_engine",
+        "importPath": "sqlalchemy.ext.asyncio",
+        "description": "sqlalchemy.ext.asyncio",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.ext.asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncSession",
+        "importPath": "sqlalchemy.ext.asyncio",
+        "description": "sqlalchemy.ext.asyncio",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.ext.asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "sessionmaker",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_session",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def get_session() -> Generator[Session, None, None]:\n    with Session(engine) as session:\n        yield session\n# ---- Lifespan (startup + shutdown) ----\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    # startup\n    SQLModel.metadata.create_all(engine)\n    yield\n    # shutdown",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "create_item",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def create_item(item_in: ItemCreate, session: Session = Depends(get_session)):\n    item = Item(name=item_in.name, vector=item_in.vector)\n    session.add(item)\n    session.commit()\n    session.refresh(item)\n    return item\n@app.get(\"/items/{item_id}\", response_model=Item)\ndef read_item(item_id: int, session: Session = Depends(get_session)):\n    statement = select(Item).where(Item.id == item_id)\n    result = session.exec(statement).first()",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "read_item",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def read_item(item_id: int, session: Session = Depends(get_session)):\n    statement = select(Item).where(Item.id == item_id)\n    result = session.exec(statement).first()\n    if not result:\n        raise HTTPException(status_code=404, detail=\"Item not found\")\n    return result\n@app.get(\"/items/\", response_model=list[Item])\ndef list_items(\n    limit: Optional[int] = 100,\n    session: Session = Depends(get_session),",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "list_items",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def list_items(\n    limit: Optional[int] = 100,\n    session: Session = Depends(get_session),\n):\n    statement = select(Item).limit(limit)\n    results = session.exec(statement).all()\n    return results\n# ---- Similarity endpoints ----\n@app.get(\"/similarity\")\nasync def similarity(vec1: str, vec2: str):",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "root",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def root():\n    # Redirect to /docs\n    return RedirectResponse(url=\"/docs\")\n@app.get(\"/ping\")\ndef ping():\n    return {\"pong\": True}\n# ---- Run directly ----\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(\"app:app\", host=\"127.0.0.1\", port=8000, reload=True)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "ping",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def ping():\n    return {\"pong\": True}\n# ---- Run directly ----\nif __name__ == \"__main__\":\n    import uvicorn\n    uvicorn.run(\"app:app\", host=\"127.0.0.1\", port=8000, reload=True)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "DATABASE_URL = \"sqlite:///./database.db\"\nengine = create_engine(\n    DATABASE_URL,\n    echo=False,\n    connect_args={\"check_same_thread\": False},\n)\ndef get_session() -> Generator[Session, None, None]:\n    with Session(engine) as session:\n        yield session\n# ---- Lifespan (startup + shutdown) ----",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "engine = create_engine(\n    DATABASE_URL,\n    echo=False,\n    connect_args={\"check_same_thread\": False},\n)\ndef get_session() -> Generator[Session, None, None]:\n    with Session(engine) as session:\n        yield session\n# ---- Lifespan (startup + shutdown) ----\n@asynccontextmanager",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "app = FastAPI(\n    title=\"HighPerf App\",\n    lifespan=lifespan,\n    docs_url=\"/docs\",\n    redoc_url=\"/redoc\",\n)\n# ---- Item endpoints ----\n@app.post(\"/items/\", response_model=Item)\ndef create_item(item_in: ItemCreate, session: Session = Depends(get_session)):\n    item = Item(name=item_in.name, vector=item_in.vector)",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "parse_vector",
+        "kind": 2,
+        "importPath": "compute",
+        "description": "compute",
+        "peekOfCode": "def parse_vector(vec_str: str) -> List[float]:\n    if not vec_str:\n        return []\n    return [float(x) for x in vec_str.split(\",\") if x.strip()]\ndef cosine(a: List[float], b: List[float]) -> float:\n    if not a or not b:\n        return 0.0\n    dot = sum(x * y for x, y in zip(a, b))\n    na = math.sqrt(sum(x * x for x in a))\n    nb = math.sqrt(sum(y * y for y in b))",
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "cosine",
+        "kind": 2,
+        "importPath": "compute",
+        "description": "compute",
+        "peekOfCode": "def cosine(a: List[float], b: List[float]) -> float:\n    if not a or not b:\n        return 0.0\n    dot = sum(x * y for x, y in zip(a, b))\n    na = math.sqrt(sum(x * x for x in a))\n    nb = math.sqrt(sum(y * y for y in b))\n    if na == 0 or nb == 0:\n        return 0.0\n    return dot / (na * nb)\ndef compute_similarity_sync(vec1_str: str, vec2_str: str) -> float:",
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "compute_similarity_sync",
+        "kind": 2,
+        "importPath": "compute",
+        "description": "compute",
+        "peekOfCode": "def compute_similarity_sync(vec1_str: str, vec2_str: str) -> float:\n    a = parse_vector(vec1_str)\n    b = parse_vector(vec2_str)\n    total = 0\n    for _ in range(10000):\n        total += 0\n    return cosine(a, b)\n# ThreadPool executor\n_executor = ThreadPoolExecutor(max_workers=4)\nasync def compute_similarity(vec1_str: str, vec2_str: str) -> float:",
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "shutdown_executor",
+        "kind": 2,
+        "importPath": "compute",
+        "description": "compute",
+        "peekOfCode": "def shutdown_executor():\n    _executor.shutdown(wait=False)",
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "_executor",
+        "kind": 5,
+        "importPath": "compute",
+        "description": "compute",
+        "peekOfCode": "_executor = ThreadPoolExecutor(max_workers=4)\nasync def compute_similarity(vec1_str: str, vec2_str: str) -> float:\n    loop = asyncio.get_running_loop()\n    return await loop.run_in_executor(_executor, compute_similarity_sync, vec1_str, vec2_str)\n# NEW: required in app.py\ndef shutdown_executor():\n    _executor.shutdown(wait=False)",
+        "detail": "compute",
+        "documentation": {}
+    },
+    {
+        "label": "Item",
+        "kind": 6,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "class Item(SQLModel, table=True):\n    id: Optional[int] = Field(default=None, primary_key=True)\n    name: str\n    vector: str  # comma-separated numeric vector (e.g. \"1,0,0\")\nclass ItemCreate(SQLModel):\n    name: str\n    vector: str",
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "ItemCreate",
+        "kind": 6,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "class ItemCreate(SQLModel):\n    name: str\n    vector: str",
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "repository",
+        "description": "repository",
+        "peekOfCode": "DATABASE_URL = \"sqlite+aiosqlite:///./test.db\"\n# Async engine + sessionmaker\nengine = create_async_engine(DATABASE_URL, echo=False, future=True)\nAsyncSessionLocal = sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)\nasync def init_db():\n    # create tables if not exist\n    async with engine.begin() as conn:\n        await conn.run_sync(SQLModel.metadata.create_all)\n# CRUD helpers\nasync def create_item(session: AsyncSession, name: str, vector: str) -> Item:",
+        "detail": "repository",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "kind": 5,
+        "importPath": "repository",
+        "description": "repository",
+        "peekOfCode": "engine = create_async_engine(DATABASE_URL, echo=False, future=True)\nAsyncSessionLocal = sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)\nasync def init_db():\n    # create tables if not exist\n    async with engine.begin() as conn:\n        await conn.run_sync(SQLModel.metadata.create_all)\n# CRUD helpers\nasync def create_item(session: AsyncSession, name: str, vector: str) -> Item:\n    item = Item(name=name, vector=vector)\n    session.add(item)",
+        "detail": "repository",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncSessionLocal",
+        "kind": 5,
+        "importPath": "repository",
+        "description": "repository",
+        "peekOfCode": "AsyncSessionLocal = sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)\nasync def init_db():\n    # create tables if not exist\n    async with engine.begin() as conn:\n        await conn.run_sync(SQLModel.metadata.create_all)\n# CRUD helpers\nasync def create_item(session: AsyncSession, name: str, vector: str) -> Item:\n    item = Item(name=name, vector=vector)\n    session.add(item)\n    await session.commit()",
+        "detail": "repository",
+        "documentation": {}
+    }
+]
